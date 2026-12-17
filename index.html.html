@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday My Love ❤️ | 18.12</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cairo (Arabic), Playfair Display (Serif), Great Vibes (Cursive) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --burgundy-dark: #24060d;
+      --burgundy-mid: #3d0c18;
+      --burgundy-light: #5a1426;
+      --cream: #f9f3e9;
+      --cream-dark: #efe4d2;
+      --blush: #e8a8ad;
+      --blush-hover: #df949a;
+      --gold: #d4af37;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Cairo', sans-serif;
+      color: var(--cream);
+      background: radial-gradient(circle at 20% 20%, #5a1426 0%, #3d0c18 45%, #24060d 100%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    .font-serif-en {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .font-cursive {
+      font-family: 'Great Vibes', cursive;
+    }
+
+    /* Floating translucent hearts background */
+    #hearts-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .floating-heart {
+      position: absolute;
+      bottom: -40px;
+      color: rgba(232, 168, 173, 0.16);
+      animation: floatUp linear infinite;
+      user-select: none;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(0.8) rotate(0deg);
+        opacity: 0;
+      }
+      15% {
+        opacity: 1;
+      }
+      85% {
+        opacity: 0.7;
+      }
+      100% {
+        transform: translateY(-110vh) scale(1.2) rotate(25deg);
+        opacity: 0;
+      }
+    }
+
+    /* Polaroid frame styles */
+    .polaroid {
+      background: var(--cream);
+      padding: 12px 12px 24px 12px;
+      border-radius: 6px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45), 0 4px 12px rgba(0, 0, 0, 0.25);
+      color: #3d0c18;
+      position: relative;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .polaroid:hover {
+      box-shadow: 0 24px 52px rgba(0, 0, 0, 0.55);
+    }
+
+    /* Tape strip at top of polaroids */
+    .tape {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-1.5deg);
+      width: 90px;
+      height: 26px;
+      background: rgba(249, 243, 233, 0.72);
+      backdrop-filter: blur(2px);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      border-radius: 2px;
+      z-index: 5;
+    }
+
+    /* Shake animation for wrong password */
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-10px); }
+      40% { transform: translateX(10px); }
+      60% { transform: translateX(-7px); }
+      80% { transform: translateX(7px); }
+    }
+
+    .shake {
+      animation: shake 0.45s ease;
+    }
+
+    /* Screen transitions */
+    .screen {
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .screen-hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(20px);
+      display: none;
+    }
+
+    /* Candle flame animation */
+    .flame {
+      width: 18px;
+      height: 30px;
+      background: radial-gradient(ellipse at bottom, #fff7d6 10%, #ffd54f 45%, #ff8f00 80%, rgba(255, 111, 0, 0) 100%);
+      border-radius: 50% 50% 35% 35% / 65% 65% 35% 35%;
+      position: absolute;
+      top: -32px;
+      left: 50%;
+      transform: translateX(-50%);
+      transform-origin: center bottom;
+      animation: flicker 0.16s infinite alternate ease-in-out;
+      box-shadow: 0 0 18px #ffd54f, 0 0 38px rgba(212, 175, 55, 0.8), 0 0 60px rgba(255, 160, 0, 0.45);
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    @keyframes flicker {
+      0% { transform: translateX(-50%) scale(1, 1) rotate(-2deg); }
+      100% { transform: translateX(-50%) scale(0.95, 1.07) rotate(2.5deg); }
+    }
+
+    .flame.blown-out {
+      opacity: 0;
+      transform: translateX(-50%) scale(0.2);
+      animation: none;
+    }
+
+    /* Smoke puff after blowing out candle */
+    .smoke {
+      position: absolute;
+      top: -34px;
+      left: 50%;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: rgba(249, 243, 233, 0.55);
+      filter: blur(4px);
+      transform: translateX(-50%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .smoke.active {
+      animation: smokeRise 1.6s ease-out forwards;
+    }
+
+    @keyframes smokeRise {
+      0% { opacity: 0.8; transform: translate(-50%, 0) scale(0.6); }
+      50% { opacity: 0.45; transform: translate(-40%, -32px) scale(1.8); }
+      100% { opacity: 0; transform: translate(-60%, -68px) scale(2.8); }
+    }
+
+    /* Envelope interaction */
+    .envelope-container {
+      perspective: 1000px;
+      cursor: pointer;
+    }
+
+    .envelope-box {
+      position: relative;
+      width: 100%;
+      max-width: 340px;
+      height: 220px;
+      margin: 0 auto;
+      background: #efe4d2;
+      border-radius: 12px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      transition: transform 0.3s ease;
+    }
+
+    .envelope-box:hover {
+      transform: translateY(-4px);
+    }
+
+    .envelope-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 0;
+      border-left: 170px solid transparent;
+      border-right: 170px solid transparent;
+      border-top: 122px solid #f9f3e9;
+      transform-origin: top center;
+      transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1), z-index 0.3s;
+      z-index: 4;
+      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.12));
+    }
+
+    @media (max-width: 380px) {
+      .envelope-box {
+        max-width: 300px;
+        height: 200px;
+      }
+      .envelope-flap {
+        border-left-width: 150px;
+        border-right-width: 150px;
+        border-top-width: 110px;
+      }
+      .envelope-front-left {
+        border-left-width: 150px !important;
+        border-bottom-width: 200px !important;
+      }
+      .envelope-front-right {
+        border-right-width: 150px !important;
+        border-bottom-width: 200px !important;
+      }
+    }
+
+    .envelope-front-left {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 0;
+      border-left: 170px solid #f5ece0;
+      border-top: 110px solid transparent;
+      border-bottom: 110px solid #f5ece0;
+      border-bottom-left-radius: 12px;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .envelope-front-right {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 0;
+      height: 0;
+      border-right: 170px solid #f2e7d7;
+      border-top: 110px solid transparent;
+      border-bottom: 110px solid #f2e7d7;
+      border-bottom-right-radius: 12px;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .wax-seal {
+      position: absolute;
+      top: 96px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #7d1a32, #3d0c18);
+      border: 2px solid rgba(212, 175, 55, 0.55);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--cream);
+      font-size: 20px;
+      z-index: 5;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+
+    .envelope-box.open .envelope-flap {
+      transform: rotateX(180deg);
+      z-index: 1;
+    }
+
+    .envelope-box.open .wax-seal {
+      opacity: 0;
+      transform: translateX(-50%) scale(0.5);
+    }
+
+    .letter-card {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transform: translateY(-20px);
+      transition: max-height 0.9s ease, opacity 0.8s ease 0.25s, transform 0.8s ease 0.25s;
+    }
+
+    .letter-card.open {
+      max-height: 900px;
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Confetti / Heart burst */
+    .burst-particle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 50;
+      font-size: 22px;
+      animation: burstMove 1.6s ease-out forwards;
+    }
+
+    @keyframes burstMove {
+      0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(0.6);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(var(--tx), var(--ty)) scale(1.3) rotate(var(--rot));
+      }
+    }
+
+    /* Custom music range slider */
+    input[type="range"].music-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 5px;
+      border-radius: 999px;
+      background: rgba(249, 243, 233, 0.22);
+      outline: none;
+      cursor: pointer;
+    }
+
+    input[type="range"].music-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--cream);
+      box-shadow: 0 0 8px rgba(249, 243, 233, 0.8);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#e8a8ad] selection:text-[#24060d]">
+
+  <!-- Floating Hearts Background -->
+  <div id="hearts-bg"></div>
+
+  <!-- Main Container -->
+  <main class="relative z-10 min-h-screen w-full flex flex-col items-center justify-center px-4 py-10">
+
+    <!-- ==================== 1. PASSWORD LOCK SCREEN ==================== -->
+    <section id="lock-screen" class="screen w-full max-w-md flex flex-col items-center text-center py-6">
+      <p class="text-sm sm:text-base tracking-wide text-[#f9f3e9]/90 font-medium mb-6" dir="ltr">
+        pov: The cutest digital surprise for your birthday
+      </p>
+
+      <!-- Password Polaroid Frame -->
+      <div class="polaroid w-64 sm:w-72 -rotate-3 hover:rotate-0 mb-8">
+        <div class="aspect-square w-full overflow-hidden rounded-[4px] bg-[#3d0c18] relative">
+          <img id="lock-photo-img"
+               data-smart-src="password-bg"
+               src="password-bg.jpg"
+               alt="Our Photo"
+               class="w-full h-full object-cover transition duration-500" />
+        </div>
+      </div>
+
+      <!-- Title -->
+      <h1 class="font-serif-en italic font-bold text-4xl sm:text-5xl text-[#f9f3e9] leading-tight drop-shadow-md" dir="ltr">
+        The Best Day
+      </h1>
+      <p class="font-cursive text-4xl sm:text-5xl text-[#e8a8ad] -mt-2 mb-8 drop-shadow" dir="ltr">
+        Is coming
+      </p>
+
+      <!-- Password Form -->
+      <form id="password-form" class="w-full max-w-xs flex flex-col gap-3.5">
+        <input
+          id="password-input"
+          type="text"
+          inputmode="numeric"
+          placeholder="Password"
+          dir="ltr"
+          autocomplete="off"
+          class="w-full rounded-full bg-[#f9f3e9] text-[#3d0c18] placeholder-[#3d0c18]/50 text-center py-3.5 px-6 text-base font-semibold shadow-lg focus:outline-none focus:ring-2 focus:ring-[#e8a8ad]"
+        />
+        <button
+          type="submit"
+          class="w-full rounded-full bg-[#e8a8ad] hover:bg-[#df949a] active:scale-[0.98] text-[#24060d] font-bold tracking-wider py-3.5 px-6 text-base shadow-lg transition cursor-pointer"
+          dir="ltr"
+        >
+          UNLOCK ♡
+        </button>
+        <p id="password-error" class="text-sm font-semibold text-[#ffd1d5] min-h-[24px] transition-opacity duration-300 opacity-0"></p>
+      </form>
+    </section>
+
+    <!-- ==================== 2. BIRTHDAY CAKE & WISH SCREEN ==================== -->
+    <section id="cake-screen" class="screen screen-hidden w-full max-w-md flex flex-col items-center justify-center text-center py-10 min-h-[85vh]">
+      <h2 class="text-xl sm:text-2xl font-bold text-[#f9f3e9] leading-relaxed mb-12 px-2 drop-shadow">
+        غمض عينك اتمنى أمنية.. وبلييييز أكون أول أمنية 😂❤️
+      </h2>
+
+      <!-- Animated SVG/CSS Birthday Cake -->
+      <div class="relative flex flex-col items-center justify-end mt-4 mb-10 select-none">
+        <!-- Candle -->
+        <div class="relative w-4 h-16 bg-gradient-to-b from-[#f9f3e9] via-[#f2d6d9] to-[#e8a8ad] rounded-t-sm shadow-md z-10 flex justify-center">
+          <div class="w-full h-1.5 bg-[#d4af37]/70 mt-3 -rotate-12"></div>
+          <div class="w-full h-1.5 bg-[#d4af37]/70 mt-3 -rotate-12"></div>
+          <div class="absolute -top-2.5 w-1 h-3 bg-[#24060d] rounded-full"></div>
+          <div id="candle-flame" class="flame"></div>
+          <div id="candle-smoke" class="smoke"></div>
+        </div>
+
+        <!-- Top Layer -->
+        <div class="relative w-40 h-14 bg-[#f9f3e9] rounded-t-2xl shadow-inner border-b-4 border-[#e8a8ad]/40 overflow-hidden">
+          <div class="absolute top-0 inset-x-0 flex justify-between">
+            <div class="w-8 h-6 bg-[#7d1a32] rounded-b-full"></div>
+            <div class="w-6 h-9 bg-[#7d1a32] rounded-b-full"></div>
+            <div class="w-10 h-5 bg-[#7d1a32] rounded-b-full"></div>
+            <div class="w-7 h-8 bg-[#7d1a32] rounded-b-full"></div>
+            <div class="w-9 h-6 bg-[#7d1a32] rounded-b-full"></div>
+          </div>
+          <div class="w-1.5 h-1.5 rounded-full bg-[#d4af37] absolute bottom-3 left-6"></div>
+          <div class="w-1.5 h-1.5 rounded-full bg-[#e8a8ad] absolute bottom-4 right-8"></div>
+          <div class="w-1.5 h-1.5 rounded-full bg-[#d4af37] absolute bottom-2 left-1/2"></div>
+        </div>
+
+        <!-- Bottom Layer -->
+        <div class="relative w-56 h-20 bg-[#5a1426] rounded-t-xl rounded-b-lg shadow-2xl border-t-2 border-[#f9f3e9]/60 overflow-hidden flex items-center justify-center">
+          <div class="w-full h-3 bg-[#e8a8ad]/80 absolute top-2"></div>
+          <div class="flex gap-4 mt-4">
+            <span class="text-[#d4af37] text-sm">✦</span>
+            <span class="text-[#f9f3e9] text-sm">♥</span>
+            <span class="text-[#d4af37] text-sm">✦</span>
+            <span class="text-[#f9f3e9] text-sm">♥</span>
+            <span class="text-[#d4af37] text-sm">✦</span>
+          </div>
+        </div>
+
+        <!-- Cake Stand Plate -->
+        <div class="w-72 h-4 bg-gradient-to-b from-[#f9f3e9] to-[#d9c8b4] rounded-full shadow-[0_12px_25px_rgba(0,0,0,0.5)] -mt-1"></div>
+        <div class="w-24 h-6 bg-gradient-to-b from-[#d9c8b4] to-[#a9947d] rounded-b-lg shadow-lg"></div>
+      </div>
+
+      <!-- Wish Button -->
+      <button
+        id="wish-btn"
+        onclick="blowOutCandle()"
+        class="mt-4 rounded-full bg-[#e8a8ad] hover:bg-[#df949a] active:scale-95 text-[#24060d] font-bold py-3.5 px-12 text-lg shadow-xl transition cursor-pointer"
+      >
+        اتمنيت
+      </button>
+
+      <!-- Wish Confirmation Message -->
+      <p id="wish-message" class="mt-6 text-lg sm:text-xl font-bold text-[#f9f3e9] leading-relaxed px-4 opacity-0 translate-y-3 transition-all duration-700 pointer-events-none">
+        العمر كله واحنا سوا يا نور عيني وحياتي كلها
+      </p>
+    </section>
+
+    <!-- ==================== 3. MAIN SCROLLABLE EXPERIENCE ==================== -->
+    <section id="main-experience" class="screen screen-hidden w-full max-w-md flex flex-col items-center gap-16 py-8 pb-24">
+
+      <!-- Section A: December 2026 Calendar Card -->
+      <div class="w-full reveal">
+        <div class="bg-[#f9f3e9] text-[#3d0c18] rounded-3xl p-6 sm:p-8 shadow-2xl border border-[#d4af37]/30 text-center">
+          <h2 class="font-cursive text-5xl sm:text-6xl text-[#3d0c18] mb-5" dir="ltr">December</h2>
+
+          <div class="grid grid-cols-7 gap-1 text-[11px] font-bold tracking-wider text-[#5a1426]/70 mb-3" dir="ltr">
+            <span>SUN</span>
+            <span>MON</span>
+            <span>TUE</span>
+            <span>WED</span>
+            <span>THU</span>
+            <span>FRI</span>
+            <span>SAT</span>
+          </div>
+
+          <div id="calendar-grid" class="grid grid-cols-7 gap-y-3 gap-x-1 text-sm sm:text-base font-semibold items-center justify-items-center" dir="ltr"></div>
+
+          <p class="font-cursive text-4xl text-[#5a1426] mt-6" dir="ltr">it's your dayy</p>
+        </div>
+      </div>
+
+      <!-- Section B: Interactive Envelope & Birthday Message -->
+      <div class="w-full flex flex-col items-center reveal">
+        <p class="text-sm sm:text-base text-[#f9f3e9]/90 mb-5 font-medium">
+          اضغط على الظرف عشان تفتحه 💌
+        </p>
+
+        <div class="envelope-container w-full" onclick="toggleEnvelope()">
+          <div id="envelope-box" class="envelope-box">
+            <div class="envelope-flap"></div>
+            <div class="envelope-front-left"></div>
+            <div class="envelope-front-right"></div>
+            <div class="wax-seal">♥</div>
+          </div>
+        </div>
+
+        <div id="letter-card" class="letter-card w-full mt-5">
+          <div class="bg-[#f9f3e9] text-[#3d0c18] rounded-2xl p-6 sm:p-7 shadow-2xl border-2 border-[#d4af37]/30 relative">
+            <div class="text-center text-[#7d1a32] text-xl mb-3">♥</div>
+            <p class="text-base sm:text-lg leading-loose font-medium whitespace-pre-line text-center">Happy birthday my future husband 🙈
+كل سنه وانت طيب يا حبيبي والعمر كلو ليك وانا علي قلبك طبعا 😂❤️❤️مفيش اغلي منك في قلبي بجد ربنا يديمك نعمه في حياتي ياروحيي وميحرمنيش منك ابداا عشان مقدرش اكمل من غيرك اصلاا ومهما كانت مشاكلنا كتيره انا هفضل احبك اكتر واكتر يا حبيبي ويارب السنه الجايه واحنا محققين كل اللي بنتمناااه ماانا هتمني معاك بردو 🤨❤️❤️بحبك اوي اوي❤️❤️❤️</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section C: Love Counter ("Our Memories") -->
+      <div class="w-full flex flex-col items-center text-center reveal">
+        <h2 class="font-cursive text-5xl sm:text-6xl text-[#f9f3e9]" dir="ltr">Our Memories</h2>
+        <p class="text-base sm:text-lg text-[#e8a8ad] mb-6 font-medium">أحلى اللحظات والذكريات سوا ♡</p>
+
+        <div class="w-full bg-[#f9f3e9] text-[#3d0c18] rounded-3xl p-6 shadow-2xl border border-[#d4af37]/30">
+          <p class="text-lg font-bold mb-5 text-[#5a1426]">سوا من 28/5/2025</p>
+
+          <div class="grid grid-cols-4 gap-2 sm:gap-3" dir="rtl">
+            <div class="bg-[#efe4d2] rounded-2xl py-3 px-1 shadow-inner border border-[#d4af37]/20">
+              <div id="cnt-days" class="text-xl sm:text-2xl font-extrabold text-[#3d0c18]">0</div>
+              <div class="text-xs font-semibold text-[#5a1426]/80 mt-0.5">يوم</div>
+            </div>
+            <div class="bg-[#efe4d2] rounded-2xl py-3 px-1 shadow-inner border border-[#d4af37]/20">
+              <div id="cnt-hours" class="text-xl sm:text-2xl font-extrabold text-[#3d0c18]">0</div>
+              <div class="text-xs font-semibold text-[#5a1426]/80 mt-0.5">ساعة</div>
+            </div>
+            <div class="bg-[#efe4d2] rounded-2xl py-3 px-1 shadow-inner border border-[#d4af37]/20">
+              <div id="cnt-minutes" class="text-xl sm:text-2xl font-extrabold text-[#3d0c18]">0</div>
+              <div class="text-xs font-semibold text-[#5a1426]/80 mt-0.5">دقيقة</div>
+            </div>
+            <div class="bg-[#efe4d2] rounded-2xl py-3 px-1 shadow-inner border border-[#d4af37]/20">
+              <div id="cnt-seconds" class="text-xl sm:text-2xl font-extrabold text-[#3d0c18]">0</div>
+              <div class="text-xs font-semibold text-[#5a1426]/80 mt-0.5">ثانية</div>
+            </div>
+          </div>
+
+          <p class="text-base sm:text-lg font-bold text-[#3d0c18] mt-6">
+            الوقت بيعدي وحبك بيزيد ❤️
+          </p>
+        </div>
+      </div>
+
+      <!-- Section D: Stacked Polaroid Photo Gallery -->
+      <div class="w-full flex flex-col items-center gap-12">
+
+        <!-- Photo 1 -->
+        <div class="polaroid w-[88%] -rotate-2 reveal">
+          <div class="tape"></div>
+          <div class="aspect-[4/5] w-full overflow-hidden rounded-[4px] bg-[#3d0c18] relative">
+            <img id="gal-img-1"
+                 data-smart-src="photo1"
+                 src="photo1.jpeg"
+                 alt="Memory 1"
+                 class="w-full h-full object-cover" />
+          </div>
+          <p class="text-center font-serif-en font-bold text-lg text-[#3d0c18] mt-4" dir="ltr">My favorite day ❤️</p>
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="polaroid w-[88%] rotate-2 reveal">
+          <div class="tape" style="transform: translateX(-50%) rotate(2deg);"></div>
+          <div class="aspect-[4/5] w-full overflow-hidden rounded-[4px] bg-[#3d0c18] relative">
+            <img id="gal-img-2"
+                 data-smart-src="photo2"
+                 src="photo2.jpeg"
+                 alt="Memory 2"
+                 class="w-full h-full object-cover" />
+          </div>
+          <p class="text-center font-bold text-base text-[#3d0c18] mt-4 leading-relaxed">ايه المشكله لما اتأخر عليك شويتين تلاته يعنيي الله 🤨</p>
+        </div>
+
+        <!-- Photo 3 -->
+        <div class="polaroid w-[88%] -rotate-1 reveal">
+          <div class="tape"></div>
+          <div class="aspect-[4/5] w-full overflow-hidden rounded-[4px] bg-[#3d0c18] relative">
+            <img id="gal-img-3"
+                 data-smart-src="photo3"
+                 src="photo3.jpeg"
+                 alt="Memory 3"
+                 class="w-full h-full object-cover" />
+          </div>
+          <p class="text-center font-bold text-base text-[#3d0c18] mt-4" dir="ltr">Ta2reban kol ayamna my favorite day 🥹♥️</p>
+        </div>
+
+        <!-- Photo 4 -->
+        <div class="polaroid w-[88%] rotate-2 reveal">
+          <div class="tape" style="transform: translateX(-50%) rotate(-2deg);"></div>
+          <div class="aspect-[4/5] w-full overflow-hidden rounded-[4px] bg-[#3d0c18] relative">
+            <img id="gal-img-4"
+                 data-smart-src="photo4"
+                 src="photo4.jpeg"
+                 alt="Memory 4"
+                 class="w-full h-full object-cover" />
+          </div>
+          <p class="text-center font-bold text-lg text-[#3d0c18] mt-4" dir="ltr">7ob 7iatiiii♥️</p>
+        </div>
+
+      </div>
+
+      <!-- Section D.5: Interactive Forever Question -->
+      <div class="w-full reveal">
+        <div class="bg-[#f9f3e9] text-[#3d0c18] rounded-3xl p-7 sm:p-8 shadow-2xl border-2 border-[#d4af37]/35 text-center relative overflow-hidden">
+          <div class="text-2xl mb-3">💍</div>
+          <h3 class="font-serif-en font-bold text-2xl sm:text-3xl text-[#3d0c18] leading-snug mb-6" dir="ltr">
+            Will you stay with me for ever🥺❤️
+          </h3>
+
+          <div class="flex items-center justify-center gap-3 sm:gap-4" dir="ltr">
+            <button
+              type="button"
+              onclick="answerForever()"
+              class="flex-1 max-w-[130px] rounded-full bg-[#5a1426] hover:bg-[#3d0c18] active:scale-95 text-[#f9f3e9] font-bold py-3 px-6 text-base shadow-lg transition cursor-pointer"
+            >
+              yes
+            </button>
+            <button
+              type="button"
+              onclick="answerForever()"
+              class="flex-1 max-w-[130px] rounded-full bg-[#e8a8ad] hover:bg-[#df949a] active:scale-95 text-[#24060d] font-bold py-3 px-6 text-base shadow-lg transition cursor-pointer"
+            >
+              Really
+            </button>
+          </div>
+
+          <p class="text-xs sm:text-sm font-semibold text-[#5a1426]/80 mt-5">
+            مهو مفيش اوبشن تالت يابيبي 🙊
+          </p>
+
+          <p id="forever-response" class="mt-4 text-base font-bold text-[#7d1a32] opacity-0 max-h-0 overflow-hidden transition-all duration-500">
+            بحبك أوي يا أحلى اختيار في حياتي ❤️
+          </p>
+        </div>
+      </div>
+
+      <!-- Section E: Music Player Card -->
+      <div class="w-full reveal flex flex-col items-center gap-4">
+        <div class="w-full max-w-sm bg-[#2b0811]/95 backdrop-blur-md rounded-3xl p-5 sm:p-6 shadow-[0_24px_55px_rgba(0,0,0,0.6)] border border-[#f9f3e9]/15" dir="ltr">
+          <!-- Album Cover -->
+          <div class="aspect-square w-full rounded-2xl overflow-hidden bg-[#3d0c18] mb-5 relative shadow-inner">
+            <img id="album-cover-img"
+                 data-smart-src="song-cover"
+                 src="song-cover.jpg"
+                 alt="Album Cover"
+                 class="w-full h-full object-cover" />
+          </div>
+
+          <!-- Track Info -->
+          <div class="mb-4">
+            <h3 class="font-serif-en text-3xl text-[#f9f3e9] font-semibold">Ana Bahebak</h3>
+            <p class="text-xs tracking-[0.22em] text-[#f9f3e9]/70 uppercase mt-1">BAHAA SULTAN</p>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="mb-5">
+            <input id="progress-slider" type="range" min="0" max="186" value="90" class="music-slider" oninput="seekAudio(this.value)" />
+            <div class="flex justify-between text-xs text-[#f9f3e9]/70 mt-1.5 font-mono">
+              <span id="current-time">1:30</span>
+              <span id="total-duration">3:06</span>
+            </div>
+          </div>
+
+          <!-- Playback Controls -->
+          <div class="flex items-center justify-center gap-8">
+            <button type="button" onclick="restartFrom90()" class="text-[#f9f3e9]/80 hover:text-[#f9f3e9] transition cursor-pointer" title="Restart from 1:30">
+              <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/>
+              </svg>
+            </button>
+
+            <button id="play-pause-btn" type="button" onclick="togglePlay()" class="w-16 h-16 rounded-full bg-[#f9f3e9] text-[#2b0811] flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition cursor-pointer" title="Play / Pause">
+              <svg id="play-icon" width="26" height="26" fill="currentColor" viewBox="0 0 24 24" class="ml-0.5">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+              <svg id="pause-icon" width="26" height="26" fill="currentColor" viewBox="0 0 24 24" class="hidden">
+                <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+              </svg>
+            </button>
+
+            <button type="button" onclick="skipForward()" class="text-[#f9f3e9]/80 hover:text-[#f9f3e9] transition cursor-pointer" title="Forward 10s">
+              <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <audio id="song-audio" preload="metadata"></audio>
+      </div>
+
+      <!-- Footer -->
+      <footer class="text-center text-xs text-[#f9f3e9]/60 pt-4">
+        Made with endless love for you ♥
+      </footer>
+    </section>
+
+  </main>
+
+  <script>
+    const START_SECOND = 90;
+    const CORRECT_PASS = '2852025';
+
+    function normalizeDigits(str) {
+      return (str || '')
+        .replace(/[٠-٩]/g, d => String.fromCharCode(d.charCodeAt(0) - 1632))
+        .replace(/[۰-۹]/g, d => String.fromCharCode(d.charCodeAt(0) - 1728))
+        .trim();
+    }
+
+    // ---------- Smart Extension Resolver (.jpeg / .jpg / .png / .webp) ----------
+    function initSmartImages() {
+      const exts = ['.jpeg', '.jpg', '.png', '.webp', '.jfif', '.jpg.jpeg', '.jpg.jpg', '.jpg.png'];
+      document.querySelectorAll('img[data-smart-src]').forEach(img => {
+        const base = img.getAttribute('data-smart-src');
+        const candidates = [base + '.jpeg', base + '.jpg', ...exts.map(e => base + e)];
+        const uniqueCandidates = [...new Set(candidates)];
+        let idx = 0;
+
+        img.onerror = function () {
+          idx++;
+          if (idx < uniqueCandidates.length) {
+            img.src = uniqueCandidates[idx];
+          }
+        };
+
+        img.src = uniqueCandidates[0];
+      });
+    }
+
+    // ---------- Floating Background Hearts ----------
+    function createFloatingHearts() {
+      const container = document.getElementById('hearts-bg');
+      const heartChars = ['♥', '♡', '❤'];
+      for (let i = 0; i < 20; i++) {
+        const heart = document.createElement('span');
+        heart.className = 'floating-heart';
+        heart.textContent = heartChars[Math.floor(Math.random() * heartChars.length)];
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.fontSize = (14 + Math.random() * 20) + 'px';
+        heart.style.animationDuration = (9 + Math.random() * 12) + 's';
+        heart.style.animationDelay = (Math.random() * 10) + 's';
+        container.appendChild(heart);
+      }
+    }
+
+    // ---------- Burst Hearts ----------
+    function spawnHeartsBurst(count = 24) {
+      const emojis = ['❤️', '💖', '💕', '♥', '✨'];
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement('span');
+        el.className = 'burst-particle';
+        el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        el.style.left = (20 + Math.random() * 60) + 'vw';
+        el.style.top = (30 + Math.random() * 50) + 'vh';
+        const tx = (Math.random() - 0.5) * 260 + 'px';
+        const ty = (-80 - Math.random() * 220) + 'px';
+        const rot = (Math.random() - 0.5) * 140 + 'deg';
+        el.style.setProperty('--tx', tx);
+        el.style.setProperty('--ty', ty);
+        el.style.setProperty('--rot', rot);
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 1650);
+      }
+    }
+
+    // ---------- 1. Password Unlock Logic ----------
+    const lockForm = document.getElementById('password-form');
+    const passwordInput = document.getElementById('password-input');
+    const passwordError = document.getElementById('password-error');
+    const lockScreen = document.getElementById('lock-screen');
+    const cakeScreen = document.getElementById('cake-screen');
+    const mainExperience = document.getElementById('main-experience');
+
+    function handleUnlock() {
+      const val = normalizeDigits(passwordInput.value);
+      if (val === CORRECT_PASS) {
+        passwordError.classList.add('opacity-0');
+        lockScreen.classList.add('screen-hidden');
+        cakeScreen.classList.remove('screen-hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        passwordError.textContent = 'الباسورد غلط يا قمر، جربي تاني ❤️';
+        passwordError.classList.remove('opacity-0');
+        passwordInput.classList.remove('shake');
+        void passwordInput.offsetWidth;
+        passwordInput.classList.add('shake');
+      }
+    }
+
+    lockForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      handleUnlock();
+    });
+
+    // ---------- 2. Cake & Wish Logic ----------
+    let wishClicked = false;
+    function blowOutCandle() {
+      if (wishClicked) return;
+      wishClicked = true;
+      document.getElementById('candle-flame').classList.add('blown-out');
+      document.getElementById('candle-smoke').classList.add('active');
+      const wishMsg = document.getElementById('wish-message');
+      wishMsg.classList.remove('opacity-0', 'translate-y-3', 'pointer-events-none');
+      spawnHeartsBurst(28);
+
+      setTimeout(() => {
+        cakeScreen.classList.add('screen-hidden');
+        mainExperience.classList.remove('screen-hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        observeReveals();
+        startSongFrom90();
+      }, 2200);
+    }
+
+    // ---------- 3A. December Calendar ----------
+    function buildCalendar() {
+      const grid = document.getElementById('calendar-grid');
+      if (!grid) return;
+      grid.innerHTML = '';
+      // Dec 1, 2026 is Tuesday (index 2 in SUN-SAT)
+      for (let i = 0; i < 2; i++) {
+        grid.appendChild(document.createElement('span'));
+      }
+      for (let day = 1; day <= 31; day++) {
+        const cell = document.createElement('div');
+        cell.textContent = day;
+        cell.className = 'w-8 h-8 flex items-center justify-center rounded-full';
+        if (day === 18) {
+          cell.className = 'w-9 h-9 flex items-center justify-center rounded-full bg-[#7d1a32] text-[#f9f3e9] font-extrabold shadow-md ring-2 ring-[#d4af37]';
+        }
+        grid.appendChild(cell);
+      }
+    }
+
+    // ---------- 3B. Envelope Toggle ----------
+    let envelopeOpen = false;
+    function toggleEnvelope() {
+      envelopeOpen = !envelopeOpen;
+      document.getElementById('envelope-box').classList.toggle('open', envelopeOpen);
+      document.getElementById('letter-card').classList.toggle('open', envelopeOpen);
+      if (envelopeOpen) spawnHeartsBurst(18);
+    }
+
+    // ---------- 3C. Love Counter from 28/5/2025 ----------
+    function updateLoveCounter() {
+      const startDate = new Date(2025, 4, 28, 0, 0, 0);
+      const now = new Date();
+      let diff = Math.max(0, Math.floor((now - startDate) / 1000));
+
+      const days = Math.floor(diff / 86400);
+      diff %= 86400;
+      const hours = Math.floor(diff / 3600);
+      diff %= 3600;
+      const minutes = Math.floor(diff / 60);
+      const seconds = diff % 60;
+
+      document.getElementById('cnt-days').textContent = days;
+      document.getElementById('cnt-hours').textContent = hours;
+      document.getElementById('cnt-minutes').textContent = minutes;
+      document.getElementById('cnt-seconds').textContent = seconds;
+    }
+
+    // ---------- 3D.5 Forever Question ----------
+    function answerForever() {
+      const res = document.getElementById('forever-response');
+      res.classList.remove('opacity-0', 'max-h-0');
+      res.classList.add('opacity-100', 'max-h-24');
+      spawnHeartsBurst(26);
+    }
+
+    // ---------- 3E. Audio Player (Starts at 90s) ----------
+    const audio = document.getElementById('song-audio');
+    const slider = document.getElementById('progress-slider');
+    const currentTimeEl = document.getElementById('current-time');
+    const totalDurationEl = document.getElementById('total-duration');
+    const playIcon = document.getElementById('play-icon');
+    const pauseIcon = document.getElementById('pause-icon');
+
+    const audioCandidates = ['song.mp3.mpeg', 'song.mpeg', 'song.mp3', 'song.m4a', 'song.mp4', 'song.wav'];
+    let audioCandidateIdx = 0;
+
+    function loadAudioSource(idx) {
+      if (idx < 0 || idx >= audioCandidates.length) return;
+      audioCandidateIdx = idx;
+      audio.src = audioCandidates[idx];
+      audio.load();
+    }
+
+    audio.addEventListener('error', function () {
+      if (audioCandidateIdx + 1 < audioCandidates.length) {
+        loadAudioSource(audioCandidateIdx + 1);
+      }
+    });
+
+    function formatTime(sec) {
+      sec = Math.max(0, Math.floor(sec || 0));
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${m}:${s < 10 ? '0' : ''}${s}`;
+    }
+
+    function setStartAt90() {
+      if (!isNaN(audio.duration) && audio.duration > 0) {
+        slider.max = Math.floor(audio.duration);
+        totalDurationEl.textContent = formatTime(audio.duration);
+        const startPos = Math.min(START_SECOND, Math.max(0, audio.duration - 1));
+        audio.currentTime = startPos;
+        slider.value = Math.floor(startPos);
+        currentTimeEl.textContent = formatTime(startPos);
+      } else {
+        audio.currentTime = START_SECOND;
+        slider.value = START_SECOND;
+        currentTimeEl.textContent = formatTime(START_SECOND);
+      }
+    }
+
+    audio.addEventListener('loadedmetadata', setStartAt90);
+
+    function startSongFrom90() {
+      setStartAt90();
+      audio.play().then(() => {
+        playIcon.classList.add('hidden');
+        pauseIcon.classList.remove('hidden');
+      }).catch(() => {});
+    }
+
+    function togglePlay() {
+      if (audio.paused) {
+        if (audio.currentTime < 1) setStartAt90();
+        audio.play().then(() => {
+          playIcon.classList.add('hidden');
+          pauseIcon.classList.remove('hidden');
+        }).catch(() => {});
+      } else {
+        audio.pause();
+        playIcon.classList.remove('hidden');
+        pauseIcon.classList.add('hidden');
+      }
+    }
+
+    function seekAudio(val) {
+      audio.currentTime = Number(val);
+      currentTimeEl.textContent = formatTime(val);
+    }
+
+    function restartFrom90() {
+      setStartAt90();
+      audio.play().then(() => {
+        playIcon.classList.add('hidden');
+        pauseIcon.classList.remove('hidden');
+      }).catch(() => {});
+    }
+
+    function skipForward() {
+      const maxD = (!isNaN(audio.duration) && audio.duration > 0) ? audio.duration : Number(slider.max);
+      audio.currentTime = Math.min(maxD, audio.currentTime + 10);
+    }
+
+    audio.addEventListener('timeupdate', () => {
+      slider.value = Math.floor(audio.currentTime);
+      currentTimeEl.textContent = formatTime(audio.currentTime);
+    });
+
+    audio.addEventListener('ended', () => {
+      playIcon.classList.remove('hidden');
+      pauseIcon.classList.add('hidden');
+    });
+
+    // ---------- Scroll Reveal ----------
+    function observeReveals() {
+      const els = document.querySelectorAll('#main-experience .reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.12 });
+      els.forEach(el => observer.observe(el));
+    }
+
+    // Init
+    loadAudioSource(0);
+    initSmartImages();
+    createFloatingHearts();
+    buildCalendar();
+    updateLoveCounter();
+    setInterval(updateLoveCounter, 1000);
+  </script>
+</body>
+</html>
